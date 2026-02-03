@@ -1,3 +1,10 @@
+- name: Enable sgallagh rabbitmq COPR repository
+  community.general.copr:
+    host: copr.fedorainfracloud.org
+    state: enabled
+    name: sgallagh/rabbitmq
+    chroot: fedora-43-x86_64
+
 - name: Install RabbitMQ packages
   package:
       name: "{{ item }}"
